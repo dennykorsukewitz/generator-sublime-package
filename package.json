@@ -53,7 +53,7 @@
     "yosay": "^3.0.0"
   },
   "devDependencies": {
-    "@yeoman/adapter": "^5.0.0",
+    "@yeoman/adapter": "^6.0.1",
     "@yeoman/types": "^1.10.3",
     "eslint": "^10.3.0",
     "eslint-config-prettier": "^10.1.8",
